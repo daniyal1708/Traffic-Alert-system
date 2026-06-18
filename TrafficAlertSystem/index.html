@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Alert System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body data-page="home">
+    <div id="messageBox"></div>
+
+    <header class="site-header">
+        <div class="brand-copy">
+            <span>Control Center</span>
+            <h1>Traffic Alert System</h1>
+            <p>Secure, simple, and efficient traffic monitoring.</p>
+        </div>
+        <nav class="site-nav">
+            <a href="login.php" class="ghost-button">Officer Login</a>
+            <a href="view_alerts.php" class="ghost-button">View Live Alerts</a>
+            <a href="creative.php" class="ghost-button">Creative Hub</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-copy">
+            <span class="eyebrow">Centralized Traffic Control</span>
+            <h2 id="typing"></h2>
+            <p>Monitor camera feeds, manage alerts, and keep traffic moving safely.</p>
+            <div class="hero-actions">
+                <a href="login.php" class="button">Login as Traffic Officer</a>
+                <a href="view_alerts.php" class="button secondary">Explore Live Alerts</a>
+            </div>
+        </div>
+        <div class="hero-panel">
+            <div class="status-card">
+                <h3>Operational Status</h3>
+                <p>All systems are connected to the traffic database for live alert tracking.</p>
+                <div class="stat-row"><span>08</span><small>Cameras</small></div>
+                <div class="stat-row"><span>24</span><small>Alerts Live</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="section-head">
+            <h2>Add Traffic Alert</h2>
+            <p>Submit an alert entry for the traffic operations team.</p>
+        </div>
+        <form action="save_alert.php" method="POST">
+            <div class="form-grid">
+                <input type="text" name="event_type" placeholder="Event Type" required>
+                <input type="text" name="camera_id" placeholder="Camera ID" required>
+                <input type="text" name="location_name" placeholder="Location Name" required>
+                <textarea name="alert_message" placeholder="Alert Message"></textarea>
+            </div>
+            <button type="submit" class="button">Save Alert</button>
+        </form>
+    </section>
+
+    <section class="cards-section">
+        <div class="card">
+            <h3>Vehicle Detection</h3>
+            <p>Tracks all detected vehicles in real time.</p>
+        </div>
+        <div class="card">
+            <h3>Speed Violation</h3>
+            <p>Detects overspeeding and unsafe driving behaviors.</p>
+        </div>
+        <div class="card">
+            <h3>Congestion Alert</h3>
+            <p>Monitors busy routes and incident hotspots.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>BSSE CEP Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
